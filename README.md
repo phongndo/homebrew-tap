@@ -14,6 +14,7 @@ brew install phongndo/tap/hz-cli
 brew install phongndo/tap/lemma
 brew install phongndo/tap/alive2-mcp
 brew install phongndo/tap/yin
+brew install phongndo/tap/rex-mcp
 brew install --cask phongndo/tap/lemma
 ```
 
@@ -35,6 +36,7 @@ brew install mark-cli
 | [`lemma`](Formula/lemma.rb) | [Lemma](https://github.com/phongndo/lemma) | `lemma` |
 | [`alive2-mcp`](Formula/alive2-mcp.rb) | [alive2-mcp](https://github.com/phongndo/alive2-mcp) | `alive2-mcp` |
 | [`yin`](Formula/yin.rb) | [Yin](https://github.com/phongndo/yin) | `yin` |
+| [`rex-mcp`](Formula/rex-mcp.rb) | [rex-mcp](https://github.com/phongndo/rex-mcp) | `rex-mcp` |
 
 ## Casks
 
