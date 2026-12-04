@@ -1,30 +1,30 @@
 class RexMcp < Formula
   desc "MCP server for the Rex terminal multiplexer"
   homepage "https://github.com/phongndo/rex-mcp"
-  version "0.3.3"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/phongndo/rex-mcp/releases/download/v0.3.3/rex-mcp-v0.3.3-aarch64-apple-darwin.tar.gz"
-      sha256 "6ab21ca1571b84446301f7a9aa88d22dcc7a075eca1f2511f648bf71d06a0883"
+      url "https://github.com/phongndo/rex-mcp/releases/download/v0.5.0/rex-mcp-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b17bb2b6b9fc06c88b5510c6bcc36021c6d96a1635e3bbb0ad5cb0c06d32edb4"
     end
 
     on_intel do
-      url "https://github.com/phongndo/rex-mcp/releases/download/v0.3.3/rex-mcp-v0.3.3-x86_64-apple-darwin.tar.gz"
-      sha256 "434951f32ab0c30e188e8c9601426adf4b62b236f839a87cca2dd5a0912c0f8d"
+      url "https://github.com/phongndo/rex-mcp/releases/download/v0.5.0/rex-mcp-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "578006207d3dc0b60895d491bfe69d0f0b2386c7ac6e8e578f3c1ab4b89ed19c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/phongndo/rex-mcp/releases/download/v0.3.3/rex-mcp-v0.3.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "83e835584b57c9e3b34555cd3507d31cd8e06e1998504aaf41ce47495fe20fff"
+      url "https://github.com/phongndo/rex-mcp/releases/download/v0.5.0/rex-mcp-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "111814fc4ead8324237fe7b0a6f5dcecec7d4483c9f71af41d46d9804e138f59"
     end
 
     on_intel do
-      url "https://github.com/phongndo/rex-mcp/releases/download/v0.3.3/rex-mcp-v0.3.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ed380e5ccf090d24ebfdea1bb13dc5d04e7b08c1044e78be8f67b200ee2daa15"
+      url "https://github.com/phongndo/rex-mcp/releases/download/v0.5.0/rex-mcp-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1ead2b83243ba9f87d11ddf9b2624f7eede6657a8582a7ea9151a564b37a3052"
     end
   end
 
