@@ -106,6 +106,35 @@ jobs:
           brew install "phongndo/tap/${{ matrix.formula }}"
           brew test "phongndo/tap/${{ matrix.formula }}"
 
+  # ssg runs on macOS alone.
+  ssg:
+    name: ssg (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@dc7099b3e807f1e2ecc61f3ecabc840eedd5586a
+
+      - name: Install and test ssg
+        run: |
+          if [[ ! -f Formula/ssg.rb ]]; then
+            echo "No ssg release has been published yet."
+            exit 0
+          fi
+          brew style phongndo/tap/ssg
+          brew install phongndo/tap/ssg
+          brew test phongndo/tap/ssg
+
   # Casks a project's release workflow generates, each with its first release: the app installed, and the command it
   # links run.
   casks:
