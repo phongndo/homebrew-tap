@@ -36,7 +36,10 @@ jobs:
       - name: Add local tap
         run: brew tap phongndo/tap "$GITHUB_WORKSPACE"
 
+      # Not on Intel: this needs shellcheck, which Homebrew no longer bottles
+      # there and would spend the whole job compiling.
       - name: Check formula style
+        if: matrix.os != 'macos-15-intel'
         run: brew style phongndo/tap
 
       - name: Install and test mark-cli
