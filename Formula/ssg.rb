@@ -1,9 +1,9 @@
 class Ssg < Formula
   desc "Keyboard-driven window manager for macOS, scriptable from Lua"
   homepage "https://github.com/phongndo/ssg"
-  url "https://github.com/phongndo/ssg/releases/download/v0.1.0/ssg-v0.1.0-macos-universal.tar.gz"
-  version "0.1.0"
-  sha256 "45fe0d71b070cd96fa1a0ff97393eb1e104a3be57f1a0f5a6234767ac3858981"
+  url "https://github.com/phongndo/ssg/releases/download/v0.1.1/ssg-v0.1.1-macos-universal.tar.gz"
+  version "0.1.1"
+  sha256 "181d3ad029b10bfde2b9cb301b2927b40081eb02ba3dc93c5db81b239b79fe1c"
   license "MIT"
 
   depends_on macos: :sonoma
