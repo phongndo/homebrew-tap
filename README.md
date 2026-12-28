@@ -16,6 +16,7 @@ brew install phongndo/tap/alive2-mcp
 brew install phongndo/tap/yin
 brew install phongndo/tap/rex-mcp
 brew install phongndo/tap/ssg
+brew install phongndo/tap/pai
 brew install --cask phongndo/tap/lemma
 ```
 
@@ -38,6 +39,7 @@ brew install mark-cli
 | [`alive2-mcp`](Formula/alive2-mcp.rb) | [alive2-mcp](https://github.com/phongndo/alive2-mcp) | `alive2-mcp` |
 | [`yin`](Formula/yin.rb) | [Yin](https://github.com/phongndo/yin) | `yin` |
 | [`rex-mcp`](Formula/rex-mcp.rb) | [rex-mcp](https://github.com/phongndo/rex-mcp) | `rex-mcp` |
+| [`pai`](Formula/pai.rb) | [Pai](https://github.com/phongndo/pai) | `pai` |
 | [`ssg`](Formula/ssg.rb) | [ssg](https://github.com/phongndo/ssg) (macOS) | `ssg` |
 
 ## Casks
